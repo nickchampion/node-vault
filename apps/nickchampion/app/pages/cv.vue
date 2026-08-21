@@ -152,16 +152,29 @@ const keyStrengths = [
 
 const expertise = [
   { label: 'Languages', skills: ['TypeScript / JavaScript', 'C#', 'SQL'] },
-  { label: 'Backend', skills: ['Node.js', 'Deno', '.NET', 'OpenAPI'] },
-  { label: 'Frontend', skills: ['Vue.js', 'HTML', 'Tailwind CSS'] },
-  { label: 'Cloud', skills: ['AWS (Cognito, Fargate, Lambda, S3, Redis, IAM, SQS, EventBridge)', 'Cloudflare (Workers, R2)', 'Docker'] },
+  { label: 'Frontend', skills: ['Vue.js / Nuxt.js', 'React.js / Next.js'] },
+  { label: 'Backend / APIs', skills: ['tRPC', 'REST', 'Node.js', 'Inngest (event-driven workflows, cron scheduling, durable execution)'] },
+  { label: 'Cloud / Infrastructure', skills: ['AWS (Cognito, Fargate, Lambda, S3, Redis, IAM)', 'Cloudflare (Workers, R2)', 'Docker'] },
   { label: 'Networking', skills: ['DNS', 'Cloudflare Tunnels', 'HTTP protocol'] },
-  { label: 'Datastores', skills: ['SQL Server', 'Postgres', 'RavenDB', 'MongoDB'] },
-  { label: 'DevOps', skills: ['GitHub Actions', 'AWS CloudFormation', 'CloudWatch', 'SSM / Secrets Manager', 'ELK / OpenSearch', 'Release automation'] },
+  { label: 'Datastores', skills: ['SQL Server', 'Postgres + pgvector', 'RavenDB', 'MongoDB'] },
+  { label: 'DevOps / Observability', skills: ['CI/CD', 'NX Monorepo', 'GitHub Actions', 'AWS CloudFormation', 'CloudWatch', 'ElasticCloud'] },
   { label: 'Search', skills: ['Elasticsearch', 'Lucene', 'Solr'] },
 ]
 
 const roles = [
+  {
+    company: 'Zestttee Health',
+    title: 'Lead Engineer',
+    dates: 'Jul 2026 – Present',
+    context: 'Sexual health and wellness e-commerce platform.',
+    summary: 'Rebuilding the platform from the ground up: migrating infrastructure from Azure to Cloudflare/Fly.io, modernising the stack from JavaScript to TypeScript, and replacing the legacy Hapi REST API with tRPC.',
+    bullets: [
+      'Architected and implemented an agentic chat system using OpenRouter and RAG; vectorised internal content in RavenDB to ground responses and deliver personalised sexual health recommendations.',
+      'Built a WhatsApp-based operations channel enabling customers to query order status, request reorders, and receive shipping updates via a conversational interface.',
+      'Adopted Inngest for durable background workflows: cron-scheduled batch jobs and event-triggered flows (order cashback, newsletter sync, inbound WhatsApp handling) with retry-able steps outside the request cycle.',
+      'Rebuilt the frontend in React/Next.js with a modern component architecture and a type-safe API layer via tRPC.',
+    ],
+  },
   {
     company: 'Hectare Agritech',
     title: 'VP of Engineering',
